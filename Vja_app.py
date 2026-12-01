@@ -230,7 +230,7 @@ def replay_carried_messages():
 LOGO_B64 = "iVBORw0KGgoAAAANSUhEUgAAAGsAAABgCAYAAAAaeIzPAAAs90lEQVR42u19eXxcxZXud07V7VWr5QXvxixmsdnkBQzEMgaDE7OEQWLmQUKA4AwkwJCQhVVSmBBmAnmByUYCA0mGQCSYQAKBYPKTgknCYoHBLPJuvMm2rH3r5Vad98e9t7slS7ZkyHvJPBW/Nm139+3uOnXO+c53vqoGDjJEhBYtWqQBaAx/6EWLFunKykrG6PjYBg31QE1NjaqoqDCZJxLBWstbt24d/+STT4497rjjPtnU1CREROFwOP3MM888dfPNN6fmz5/fxcw9IpJ5aWVlpaqqqjJEJKNT/jEaq7Kykqurqy0AFBQUYPXq1QWPPPLIlxobG8/at2/fCbFYbFwqlUJeXh6YOTAiUqkUjDEQkZSIrJo8efLTl1xyyW8qKiq2JRKJQRfA6PgIxqqsrNTV1dVuQUEBfvzjH19SV1d3+6ZNm453HEdPmTKlcdy4cb8sKytbv3Dhwrfz8/PzAOQBsAB6e3t7JzY0NOS9+eabJ27evHn52rVrpyul8iKRyJ8uvfTSX15++eU/I6Ke8vJyVVtbO2qwj2gsBmAbGhqOvP32278XDoc/NXbs2M1Lly69s7y8/NW1a9eOv/POO482xly+adOm8LHHHntmJBIBAHR0dPStW7fu9eOPP96Nx+Mv3XjjjW/Pmzfv7eeee+6Empqab3Z2ds4jonW33HLLVfPnz//zokWL9B//+Ed3dPoPwViVlZV8zz332EceeeSa73znO/dOmDAhffvtt994+umnP3/XXXfdtHLlys9Fo9EpRJSeMGHCxjlz5tCWLVseI6K9SiluampS1trDS0pKPrV+/fqxjuOMBdA7e/bsf/vud7/7w3Xr1i352te+dndra+vMpUuX/sOdd97536MedgijsrJSA8BTTz11zic/+Un54he/+HpJSQmeeuqpU5cuXdp6/vnny0033fTEq6++epGIFEUiEYRCoUGvFYlEICLqrbfeOv2666770QUXXCBnnnlm509/+tPzRERfd911vznhhBPkvvvu+zQRYRQtHoJ3iciYM888c2dFRcWbIhK57bbbzj711FPlnHPO+XVfX98RzP3mlAGwD80zNx/a8wDYf8Lll1/+wpIlS+QXv/jFjVprXHTRRa8sWbIkJSL5QWkwaoIRjNtuu+3apUuXyiuvvDJXRPIuuOACe+65576Un5+fqZtqamrUcCZWREhEuLy8POT/fer111//2rJlyxKbNm2asGrVqpmzZ8/uuvXWW78NAH4NNzqGOwoKCu5cvnz53vz8fNx1111Xnn322fLOO++UAsCDDz7oHOp1a2pqQgCwY8eOWQsWLEh//etfv5aZsXz58qZly5bVExFGWGz/fz0YABzHiWzYsGFdV1eX+vDDDwu11mbOnDm7y8vL1YoVKw4ZBLz33ntueXm5mjx58sZkMpnSWs82xnBJSYlqb2/v9Y01OkZirI6Ojq6JEyeekpeXZ84666y/dHd3q6qqqstqa2sNER0SbVRZWcmvvfaaU1tbax5++OHblVKxlpaWh6LRqN2wYQOi0SjlsByjY7ijsLDwy8XFxfK9733vahEJl5eXP3fiiSfKI488cl44HA6epiorK3VdXZ3281K/GwCqqalRPthQAMDMePnll887/fTT5ZJLLnmFiPDAAw9cXFJSYpctW1Yb5MNRC4xgFBcXf3nq1Kkyf/781K9//etSEclfvnz5cyeddJJccsklP+rt7Z0WFMDDGVpriMika6+99rsLFy6U888//y0R0du2bVu0aNGi3smTJ8sFF1zw5KixDqEojsfj35w/f/5yrXX7+++/P+eLX/ziFbfccsvq++67767nn39+hYiAiP57/PjxtV/60pfchQsXvgAgFQDA4DobNmwoe+yxx8Y2NjZetnv37k9qrTFlypQ7H3300XueffbZim9961v/NWPGjJ35+flt69at27Fq1aplIqIBjLIZwzXW+PHjvx2NRudt3bp1+dVXX71648aNxx922GErf/WrX30OgHz729/+5zfffPOqRCIxJRaLYd++fQiFQigqKgIRobOzE93d3Rg3bhySySRCoVBbaWlpzS233PJdAHT55Zff3dTUdHFRUdH7Tz31VPk111zzm02bNm2pr68/Z9RYwx8aAIwxNh6Px4koISIL77777iufffbZO+bMmbOzoKDghXPPPfeh2traBQBmNjY2Hv3WW28d0dDQgL1796p0Oo0jjjjCHn/88XTyySe3zJs37xUAiccff3z2woUL74hGo5cbY7B8+fJ7b7755lsdx0l//vOfjxtjRqmmQ/GskpKSb40dO3ZRY2PjmT6cFhEp+MY3vnHDtm3bvtrZ2VnQ0dGB/Pz81paWlmdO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"
 LOGO_PRINT_B64 = "iVBORw0KGgoAAAANSUhEUgAAAIYAAAB4CAIAAAC4gx2vAAArdElEQVR42u29eZRe1XUn+tv73PtNNUtVmifEJAZj4xXAxoBjOs96jbGxeW0nuLPS0DybZy/n5dl+HWd18kzyPHstzyFuY6eh4yQPkhA7dJzGgY4xbQYDjQ0CmUFIQkhIKpVKNX/DvWf/3h/n3ltflWqSRF7jt+qsWlqlr747nX329Nu/fa6QxBIG2wYAERGR9j9J28DyOIUhC4uEpJmJiKou8YwkvfequvRDlseSRGJmJJ1z4b+Tk5N79ux58sknDx48ODg4ODw83Gq1zMw5t3LlylWrVq1ateq8884766yz+vr62sWpqst6c6oiCWoR5vHgwYN333333//93+/YsaPValUqlfXr169bt663t7ezszOO44mJiaGhocHBwX379tXrdVU988wzr7zyyve9731nnXVWccJljTl5kXjvg2bcf//9t9xyy8MPP9zX13fZZZdt3779kksuWbt27QLnGhkZeeyxx+699977779/375955577k033fTe975XVdvFvDyWKpLCbz/99NO/+7u/+8QTT2zfvv0DH/jAZZddFr6wa9euhx56aMeOHUNDQ0ePHm02m0mSdHZ2rlixoru7e9u2bW9+85svvPDC8OVnnnnmO9/5zp133jkwMPC5z33uqquuCpdYlspSRRKiJlX90pe+dPPNN1999dWf+tSnzjzzTACPPvrot771rfvvv39kZGTVqlVr1qw5/fTTV61a1dnZKSITExPDw8N79+7dt2/fkSNH4jh+05vedOONNwYZHDly5FOf+tR3vvOdG2644Wtf+1oURctSWVKAZGZpmpL84Ac/WKlU/vIv/zJI6KGHHrryyisHBgauuuqqW2+99dlnn/Xec/7x0ksv3Xnnndddd93q1asvvPDCv/3bvw2fP/DAA/39/VdffXWj0fDeh8Bhecw3spiV5Cc/+clyufz444+HP/zhH/5hrVa76aabnn/++fYDvPfe+/S40f6dwcHB3/u93+vu7r7hhhvq9XqQ1qpVq6677rricstjXpGE2Xz00UcBfP/73w9K87GPfaxcLv/gBz8oxJCm6cIL3MwKUYVPHnvssYGBgWuvvTZJEpI//elPAdxxxx3LUllEJGF23v3ud19xxRVhsu66664QcZFMkuQkps/Mghh27dpVrVa//OUvh8+vv/76Cy64IE3TZdu1iOEaGxvr6+u79dZbw0q/6KKLbrzxRpKtVutUTh0O//znP79hw4apqSkzu//++6vV6rPPPrusKAsMBVCv1+v1+tatW0VkbGxsz54973jHO049vwvpyNve9rbh4eH9+/eLyJYtW5xzQ0NDy1HVQvMWchFVDcs2iqIoio4dO6aqS0QkF4jlRGR0dNR7Xy6XAQS9ieN4ed4XEYmq1uv1HTt2iEhnZ+dll112yy23FMv8VOQhIl//+te3bdu2bt06kjt37pyamipws+Ux79wNDQ1FUXTBBReEvOGpp56KougjH/lI4RJOyO4Xvp3k1772NQA//OEPgz9/xzveAeCJJ55Y9iWLuPfDhw8H+PYP/uAPwqd/93d/JyLvfe97Dx48GD4J0W1ISmyuMSsCbjQaH/3oRwH8yZ/8Sfjk29/+NoBKpfLYY48ti2QRkRw8eHDVqlUf/vCHReQLX/hCkbqfe+65fX19f/RHf7Rv376ln3FkZOTWW2/dtGnTwMDA3/zN34QP77rrLhH56Ec/umXLlgcffHBZJIuIZHBwsFKpPPzww7fffjuAD33oQ+Pj4yTr9frnPve5zZs39/T0XHXVVV/60pfuu+++l19+eXJystAGM2s0GkNDQ48//vhtt932m7/5m6tXr+7r6/vQhz50+PDhkNl8+tOfBvD7v//74+PjAwMDDz/88LJIFhdJtVr94Q9/SPLuu+/u7+/ftGnTn/3ZnxVf+v73v3/DDTecc84569evX7t27caNG88555xLLrnk0ksvPf/887ds2bJ27dq1a9du3rz53e9+97e//e3h4eFw4D333HPRRRfVarVvfvObQR37+/uXRbLwiKYxYREze+c73/ncc8/dfPPNN91002c+85nrr7/+uuuuu+aaa6655hoAR48effbZZw8cOHDs2LGxsTHvfa1WGxgYWLly5ZlnnnnaaaeFU42Ojt5222233nrrE088cc0119xxxx1bt24tYrDlkGrxiCtoyb333kuy2WwGWe3atesjH/nI6tWru7q6Lrvssk984hPf+9739uzZU3xhFhZ56NChH/3oR5/97Ge3b9/e39/f39///ve//6GHHgpfCDHYwYMHBwYGwofLWrK4loTE0DkXPMTpp5/+jW9847Of/eyPf/zje+6557777vvud787MTFRq9VWrFhRq9VCvWRycjL4kqmpqWq1unLlyosuuui3fuu33v72t/f394cqbzhtUMSC47I85hvRHFUtEedcyCS6urquvvrqq6++GsDg4ODevXtffvnlAwcOjI+PT05OqmoURT09PRs2bNi4ceOGDRs2bNjQXsMP+WYh73Dy5Uk/YZEUCFVR4ArLPNBQLr744oXP6L0Phx8PkYW0ZlkqSxVJMO5zakyxzAuzE3x1Ua5v/3dOvCR8v16vt1qtZbbK4hhXd3f3ypUrH3rooQXWbwiWVNU555yLoij8G35xzgW1mO8MwQw+8sgjzrnNmzcvz/tCIgkw7bXXXnv77bc3Go1i7b+6QV2Q6Fe/+tUrrrhizZo1y8yuRUy/mR08eLCrq+t3fud3Apz1Klb9ChTyi1/8IoCnnnoqAGLLwe7idIi//uu/BlBgXKcumIL4QvK2224DEHL4ZXksLpJimgLGdeONN05MTBSCObnaeyHRVqv18Y9/HMBXvvKVZXmcgEjC7JO877771q1bt2bNmu9+97vt2GIBzgcofpYA2sH59r/eddddZ5111ooVK773ve8ty+OERVJI5dixY7/9279dqVS2bdv2la985aWXXppTD4IM5jRur7zyyi233PLGN76xUqlcf/31ARKexfVaHvON2fFVEQvt3r37m9/85p133jkxMXHeeee95S1vufTSS88+++yBgYHu7u4omoHEjIyMHDlyZPfu3Q8++OCDDz741FNPdXZ2vutd77rpppvOO+88tLG/l8dSOcHHU1LDDE5OTj7wwAP/8A//8JOf/OTw4cPj4+NdXV1dXV29vb21Wi1UDycnJ4eHh0dHR7u6ulavXn355Zdv3779yiuvrNVqmNkasTxOUiTtyV370j506NDevXv37t27f//+oaGhsbGxQJ/o7+/fsGHD1q1bN27cuG7dujkxruXxKoikXWPCzC5xpRcY17Jm/LOIZJbetGO6xyMumNlWujz+2UWyPP6/gx2Xx7JIlseySJZFsjxOZUSvnVvJ6pXA4hHbAlHdksOV12xk+MsacYWblmUt+WcdPzk29OTUlIs8LEtxCFCmZSACU5RTf/WK9atLZQNdLpSgW6NM7xs9coTQiEYQoiKBKpClVgI1uhRnxeUrulfKskgWslkif/vS7j/ev0c6InhlnngWvziB0Cxi98TkaZddtaZUljmAA/zFvhcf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"
 COMPANY_NAME = "Touchlight Infra Services"
-APP_VERSION = "2026.11.25a"  # bump on each deploy; shown in Admin to confirm which build is live
+APP_VERSION = "2026.12.01b"  # bump on each deploy; shown in Admin to confirm which build is live
 
 
 def _secret(key: str, default=""):
@@ -2179,6 +2179,7 @@ def _note_missing_sheet(worksheet: str) -> pd.DataFrame:
 SCOPED_SHEETS = {
     "Installations": ("location",), "UploadedInstallLog": ("location",), "AnalyticsRaw": ("location",),
     "MapRecords": ("location",), "Inventory": ("location",), "Returns": ("location",),
+    "MeterEntryData": ("section",),
     "Transfers": ("from_location", "to_location"), "Locations": ("location_name",),
 }
 # Admin-only sheets: read as empty in the supervisor app, whatever asks.
@@ -2382,6 +2383,7 @@ def append_rows(worksheet: str, rows, columns) -> bool:
 # Sheets the supervisor app may write to, and only through the Store's own
 # saves (which build on get_data_unscoped). Everything else is read-only there.
 SUPERVISOR_WRITABLE = {"Inventory", "Returns", "Transfers",
+                       "MeterEntryData",   # Meter Entry Export: their uploads and slip corrections
                        # Material Handover tab (handover users)
                        "OldMeterHandover", "OldMeterHandoverLines", "OldMeterBurnt", "OldMeterMRT", "OldMeterLog"}
 
@@ -2503,6 +2505,12 @@ DETAIL_FIELD_HEADERS = {
     "change_slip": "Remarks",
     # "Is Check Meter" (column AA/AB of the MI export): Yes / No.
     "check_meter": "Is Check Meter",
+    # For the Meter Entry Export (MeterUploader): captured with every upload so
+    # the export never needs the MI file again.
+    "sc_no": "SC No",
+    "final_kwh": "Old Meter Final Reading kWh",
+    "po_no": "Old Meter PO Number",
+    "po_date": "Old Meter PO Date",
 }
 
 # Column headers required to parse a full installation record (bulk upload,
@@ -2551,6 +2559,12 @@ def extract_detail_fields(ws, row: int, optional_map: dict) -> dict:
             out[key] = change_slip_no(val)
         elif key == "check_meter":
             out[key] = check_meter_flag(val)
+        elif key == "po_date" and isinstance(val, (datetime, date)):
+            out[key] = (val.date() if isinstance(val, datetime) else val).isoformat()
+        elif key == "sc_no":
+            out[key] = me_svc(val)
+        elif key == "final_kwh" and isinstance(val, float):
+            out[key] = f"{val:g}"
         else:
             out[key] = str(val).strip() if val is not None else ""
     return out
@@ -7430,7 +7444,7 @@ def remove_analytics_rows(keys) -> tuple:
 #               time / installer: the app's copy is replaced by the file's
 # Nothing is deleted that the file does not have a version of.
 MASTER_FIELDS = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no",
-                 "lat", "long", "change_slip", "check_meter"]
+                 "lat", "long", "change_slip", "check_meter", "sc_no", "final_kwh", "po_no", "po_date"]
 
 
 def _mf_blank(v) -> bool:
@@ -7776,7 +7790,8 @@ def _execute_push(parsed_records, source_label="install(s)", rerun: bool = True)
             st.warning(f"⚠️ No {INSTALLER_ID_PREFIX} installer records to push.")
         return 0
 
-    detail_cols = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter"]
+    detail_cols = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter",
+                   "sc_no", "final_kwh", "po_no", "po_date"]
     df_log_existing = get_data_fresh("UploadedInstallLog")
     if df_log_existing.empty:
         df_log_existing = pd.DataFrame(columns=["key", "date", "time", "installer_id", "tech_name", "source"] + detail_cols)
@@ -7823,6 +7838,8 @@ def _execute_push(parsed_records, source_label="install(s)", rerun: bool = True)
             "lat": rec.get("lat") or "", "long": rec.get("long") or "",
             "change_slip": rec.get("change_slip") or "",
             "check_meter": rec.get("check_meter") or "",
+            "sc_no": rec.get("sc_no") or "", "final_kwh": rec.get("final_kwh") or "",
+            "po_no": rec.get("po_no") or "", "po_date": rec.get("po_date") or "",
             "source": source_label,
         })
         dates_with_new.add(rec["date"])
@@ -8022,7 +8039,8 @@ def get_data_fresh(worksheet: str) -> pd.DataFrame:
 # Details that can be completed on an install already in the log without
 # touching any count. Section and meter type are left alone: they decide which
 # Installations row and which of 1PH / 3PH an install was counted under.
-FILLABLE_DETAILS = ("sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter")
+FILLABLE_DETAILS = ("sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter",
+                    "sc_no", "final_kwh", "po_no", "po_date")
 
 
 def _is_blank(v) -> bool:
@@ -8295,7 +8313,8 @@ def push_parsed_records_to_installations(parsed_records, source_label="install(s
 # AnalyticsRaw's `review` column, so it is never offered again.
 SYNC_RETRY_SEC = 60        # catch-up: how often the tab retries a sync that didn't finish
 REVIEW_COL = "review"
-_PUSH_DETAIL_COLS = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter"]
+_PUSH_DETAIL_COLS = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter",
+                     "sc_no", "final_kwh", "po_no", "po_date"]
 
 
 def analytics_pending(fresh: bool = False) -> dict:
@@ -9515,6 +9534,884 @@ else:
 if st.session_state.get("main_tabs") in _TAB_LABELS and st.query_params.get("tab") != st.session_state["main_tabs"]:
     st.query_params["tab"] = st.session_state["main_tabs"]
 
+# ══════════════════════════════════════════════════════════════════════════════
+#  METER ENTRY EXPORT — change slips, series fill, duplicates, Excel for
+#  MeterUploader ("Smart Meter Changes Entry (Received From AMISP)" → AAO)
+# ══════════════════════════════════════════════════════════════════════════════
+# The installs come from the install log (UploadedInstallLog — every upload and
+# the Analytics auto-loader already feed it, with SC No, final kWh and the old
+# meter PO captured from the MI file). The "MeterEntryData" sheet only keeps
+# what the log can't: slip-book numbers, manual slip corrections and what has
+# been submitted on the portal — one row per Consumer No. The slip logic below
+# is pure (DataFrame in, DataFrame + reports out) so it can be tested without
+# Sheets; render_meter_entry_section() is the UI.
+METER_ENTRY_SHEET = "MeterEntryData"
+METER_ENTRY_COLS = ["date", "time", "installer_id", "section", "sc_no", "consumer_no", "old_meter_no",
+                    "new_meter_no", "final_kwh", "po_no", "po_date", "slip_app", "slip_file", "slip_final",
+                    "slip_source", "confidence", "note", "submitted", "updated_at"]
+ME_UPLOAD_HEADERS = ["SC No", "New Meter Serial Number", "Old Meter Serial Number", "Old Meter Final Reading kWh",
+                     "Remarks", "Old Meter PO Number", "Old Meter PO Date", "Installation Date",
+                     "Installation Time", "Installer LoginID", "Section", "Alt Service No", "Slip status",
+                     "Confidence", "Notes"]
+
+
+def me_svc(v) -> str:
+    """A service number as plain digits text ("6436012345.0" / 6.436e9 -> "6436012345")."""
+    if v is None:
+        return ""
+    if isinstance(v, float):
+        if pd.isna(v):
+            return ""
+        return str(int(v)) if v == int(v) else str(v)
+    s = str(v).strip()
+    if s.lower() in ("", "nan", "none"):
+        return ""
+    if s.endswith(".0") and s[:-2].isdigit():
+        s = s[:-2]
+    try:
+        if "e" in s.lower() and float(s) == int(float(s)):
+            return str(int(float(s)))
+    except ValueError:
+        pass
+    return s
+
+
+def slip_check(v):
+    """(valid 6-digit slip or "", suggestion or "").
+    Exactly 6 digits is valid. "471727Q" (6 digits + a letter) is only a
+    suggestion — never used automatically. "NO", "N0", "BO", blank, 5 or 7
+    digits are invalid."""
+    s = me_svc(v).upper().replace(" ", "")
+    if len(s) == 6 and s.isdigit():
+        return s, ""
+    m = _re.fullmatch(r"([A-Z]?)(\d{6})([A-Z]?)", s)
+    if m and (m.group(1) or m.group(3)):
+        return "", m.group(2)
+    return "", ""
+
+
+def po_date_parse(v, today=None):
+    """Old meter PO date -> (date or None, flag text).
+    Text with AM/PM ("11/25/2021 12:00:00 AM") is month/day/year. Other text is
+    day/month/year unless the middle part can only be a day. A real date cell
+    is taken as is, but a date in the future is tried with day and month
+    swapped (Excel's usual mix-up) and flagged."""
+    today = today or date.today()
+    if v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip() in ("", "nan", "None"):
+        return None, ""
+    d = None
+    if isinstance(v, datetime):
+        d = v.date()
+    elif isinstance(v, date):
+        d = v
+    else:
+        s = str(v).strip()
+        mdy = bool(_re.search(r"\b(AM|PM)\b", s, _re.I))
+        m = _re.match(r"^(\d{1,4})[/\-.](\d{1,2})[/\-.](\d{2,4})", s)
+        if m:
+            a, b, c = (int(x) for x in m.groups())
+            try:
+                if a > 31:                                  # 2021-11-25
+                    d = date(a, b, c)
+                else:
+                    y = c + 2000 if c < 100 else c
+                    if mdy or b > 12:
+                        d = date(y, a, b)                   # month / day / year
+                    else:
+                        d = date(y, b, a)                   # day / month / year
+            except ValueError:
+                d = None
+        if d is None:
+            p = pd.to_datetime(s, errors="coerce", dayfirst=True)
+            d = None if pd.isna(p) else p.date()
+        if d is None:
+            return None, f"PO date '{s}' unreadable"
+    if d > today:
+        try:
+            sw = date(d.year, d.day, d.month)
+            if sw <= today:
+                return sw, f"PO date {d:%d-%m-%Y} was in the future — read as {sw:%d-%m-%Y} (day/month swapped)"
+        except ValueError:
+            pass
+        return d, f"PO date {d:%d-%m-%Y} is in the future"
+    return d, ""
+
+
+def po_no_flag(v) -> str:
+    s = me_svc(v)
+    if s and not _re.fullmatch(r"[A-Za-z0-9/\-]+", s):
+        return f"PO number '{s}' has stray characters"
+    return ""
+
+
+def me_apply_slip_file(df: pd.DataFrame, slip_map: dict, now_txt: str) -> int:
+    """Put our slip-book numbers (service no -> slip) on matching rows, by
+    Consumer No or SC No. Submitted rows are left alone. Returns rows changed."""
+    n = 0
+    for i, (cn, sc, sub) in enumerate(zip(df["consumer_no"], df["sc_no"], df["submitted"])):
+        v = slip_map.get(cn) or slip_map.get(sc)
+        if v and sub != "Y" and df.iat[i, df.columns.get_loc("slip_file")] != v:
+            df.iat[i, df.columns.get_loc("slip_file")] = v
+            df.iat[i, df.columns.get_loc("updated_at")] = now_txt
+            n += 1
+    return n
+
+
+def _me_fits(v: int, pos: int, seq_known: list) -> bool:
+    """Does slip v at sequence position pos sit on the installer's series —
+    i.e. the nearest known slip before or after it is exactly the right
+    distance away?"""
+    before = [(p, s) for p, s in seq_known if p < pos]
+    after = [(p, s) for p, s in seq_known if p > pos]
+    ok = False
+    if before:
+        p, s = before[-1]
+        ok |= (v - s == pos - p)
+    if after:
+        p, s = after[0]
+        ok |= (s - v == p - pos)
+    return ok
+
+
+def compute_slips(df: pd.DataFrame) -> tuple:
+    """Work out slip_final / slip_source / confidence / note for EVERY row
+    (all sections, all dates — duplicates and series need the whole picture).
+    Returns (df, reports) where reports has DataFrames for the Excel sheets."""
+    d = df.copy().reset_index(drop=True)
+    for c in METER_ENTRY_COLS:
+        if c not in d.columns:
+            d[c] = ""
+    d = d.astype(str).replace({"nan": "", "None": ""})
+    n = len(d)
+    final = [""] * n
+    source = [""] * n
+    conf = [""] * n
+    notes = [[] for _ in range(n)]
+    known = [False] * n            # slip counts as known for series work
+    locked = [False] * n           # submitted / manual: never changed
+    disagree = []                  # (row, file, app, chosen)
+    rep_dup, rep_rev, rep_flag = [], [], []
+
+    # 1. What each row starts with --------------------------------------------
+    for i in range(n):
+        if d.at[i, "submitted"] == "Y" and slip_check(d.at[i, "slip_final"])[0]:
+            final[i], source[i], known[i], locked[i] = slip_check(d.at[i, "slip_final"])[0], d.at[i, "slip_source"] or "submitted", True, True
+            conf[i] = "existing"
+            continue
+        if d.at[i, "slip_source"] == "manual" and slip_check(d.at[i, "slip_final"])[0]:
+            final[i], source[i], known[i], locked[i] = d.at[i, "slip_final"], "manual", True, True
+            conf[i] = "existing"
+            continue
+        f, fs = slip_check(d.at[i, "slip_file"])
+        a, as_ = slip_check(d.at[i, "slip_app"])
+        for raw, sug, lbl in ((d.at[i, "slip_file"], fs, "slip book"), (d.at[i, "slip_app"], as_, "MI Remarks")):
+            if sug:
+                notes[i].append(f"{lbl} '{raw}' looks like {sug} — not used, check it")
+            elif me_svc(raw).isdigit() and len(me_svc(raw)) != 6:
+                notes[i].append(f"{lbl} '{raw}' is not 6 digits — ignored")
+        if f and a and f != a:
+            final[i], source[i] = f, "file"
+            disagree.append(i)
+        elif f or a:
+            final[i] = f or a
+            source[i] = "both" if (f and a) else ("file" if f else "app")
+        if final[i]:
+            known[i] = True
+            conf[i] = "existing"
+
+    # Installer sequences: one entry per installation (same new meter number
+    # under two service numbers = one installation), in date + time order.
+    d["_ord"] = d["date"] + " " + d["time"]
+    inst_key = [d.at[i, "new_meter_no"] or ("SVC:" + d.at[i, "consumer_no"]) for i in range(n)]
+    twins = {}
+    for i, k in enumerate(inst_key):
+        twins.setdefault(k, []).append(i)
+    rep_of = {k: v[0] for k, v in twins.items()}             # representative row per installation
+    for k, rows_ in twins.items():                           # a twin's known slip counts for the install
+        r0 = rows_[0]
+        if not final[r0]:
+            for r in rows_[1:]:
+                if final[r]:
+                    final[r0], source[r0], conf[r0], known[r0], locked[r0] = final[r], source[r], conf[r], True, locked[r]
+                    break
+
+    seqs = {}
+    for k, r0 in rep_of.items():
+        seqs.setdefault(d.at[r0, "installer_id"].strip().upper(), []).append(r0)
+    for who in seqs:
+        seqs[who].sort(key=lambda r: (d.at[r, "_ord"], r))
+
+    # 2. Slip book vs MI Remarks disagreements: keep the book unless the book
+    #    breaks the series and the MI value fits it.
+    for i in disagree:
+        r0 = rep_of[inst_key[i]]
+        who = d.at[r0, "installer_id"].strip().upper()
+        seq = seqs.get(who, [])
+        pos = seq.index(r0) if r0 in seq else -1
+        sk = [(p, int(final[r])) for p, r in enumerate(seq) if known[r] and r != r0]
+        f, a = slip_check(d.at[i, "slip_file"])[0], slip_check(d.at[i, "slip_app"])[0]
+        chosen = f
+        if pos >= 0 and not _me_fits(int(f), pos, sk) and _me_fits(int(a), pos, sk):
+            chosen = a
+            final[i], source[i] = a, "app"
+            if r0 != i:
+                final[r0] = a
+            notes[i].append(f"slip book {f} breaks the series; MI Remarks {a} fits — used {a}")
+        else:
+            notes[i].append(f"slip book {f} and MI Remarks {a} differ — used slip book")
+        rep_flag.append(i)
+        disagree_row = (i, f, a, chosen)
+        disagree[disagree.index(i)] = disagree_row
+
+    # 3. Duplicates across ALL rows: a slip on more than one installation is
+    #    blanked on every copy that isn't submitted or manually set.
+    by_slip, rows_of_slip = {}, {}
+    for i in range(n):
+        if final[i]:
+            by_slip.setdefault(final[i], set()).add(inst_key[i])
+            rows_of_slip.setdefault(final[i], []).append(i)
+    used = set(by_slip)                                       # nothing generated may reuse these
+    dup_removed = 0
+    for s, insts in by_slip.items():
+        if len(insts) < 2:
+            continue
+        rows_ = rows_of_slip[s]
+        svcs = [d.at[i, "consumer_no"] for i in rows_]
+        for i in rows_:
+            others = ", ".join(x for x in svcs if x != d.at[i, "consumer_no"])
+            rep_dup.append({"Slip": s, "SC No": d.at[i, "consumer_no"], "Installer": d.at[i, "installer_id"],
+                            "Date": d.at[i, "date"], "Time": d.at[i, "time"], "Section": d.at[i, "section"],
+                            "Also on": others, "Kept": "Yes" if locked[i] else "No — blanked"})
+            if not locked[i]:
+                final[i], source[i], conf[i], known[i] = "", "", "", False
+                notes[i].append(f"slip {s} also used on {others} — blanked")
+                dup_removed += 1
+        for k in insts:                                       # representatives follow their rows
+            r0 = rep_of[k]
+            if final[r0] == s and not locked[r0]:
+                final[r0], known[r0] = "", False
+
+    # 4. Reversed days: an installer-day whose slips run DOWN with time.
+    rev_days = set()
+    for who, seq in seqs.items():
+        days = {}
+        for r in seq:
+            days.setdefault(d.at[r, "date"], []).append(r)
+        for day, rows_ in days.items():
+            ks = [int(final[r]) for r in rows_ if known[r]]
+            if len(ks) >= 2:
+                steps = [b - a for a, b in zip(ks, ks[1:])]
+                if sum(1 for x in steps if x < 0) > len(steps) / 2:
+                    rev_days.add((who, day))
+                    rep_rev.append({"Installer": d.at[rows_[0], "installer_id"], "Date": day,
+                                    "Slips in time order": ", ".join(str(x) for x in ks),
+                                    "Problem": "slips run downward with time (filled in reverse?)"})
+
+    # 5. Series fill, per installer -------------------------------------------
+    def _set(r, v, c, why):
+        final[r], source[r], conf[r], known[r] = str(v), "series", c, True
+        used.add(str(v))
+        notes[r].append(why)
+
+    def _gen_ok(vals):
+        bad = [v for v in vals if str(v) in used or v < 100000 or v > 999999]
+        return not bad, bad
+
+    svc_of_slip = {final[i]: d.at[i, "consumer_no"] for i in range(n) if final[i]}
+
+    for who, seq in seqs.items():
+        m = len(seq)
+        # HIGH: blanks between two known slips with exactly the right room.
+        p = 0
+        while p < m:
+            if known[seq[p]]:
+                p += 1
+                continue
+            q = p
+            while q < m and not known[seq[q]]:
+                q += 1
+            if p > 0 and q < m:
+                a, b = int(final[seq[p - 1]]), int(final[seq[q]])
+                day_rev = any((who, d.at[seq[x], "date"]) in rev_days for x in range(p, q))
+                vals = [a + (x - p + 1) for x in range(p, q)]
+                ok, bad = _gen_ok(vals)
+                if day_rev:
+                    for x in range(p, q):
+                        notes[seq[x]].append("day's slips run downward — not filled")
+                elif b - a == q - p + 1 and ok:
+                    for x, v in zip(range(p, q), vals):
+                        _set(seq[x], v, "HIGH", f"series {a}→{b}")
+                elif b - a == q - p + 1:
+                    for x, v in zip(range(p, q), vals):
+                        if str(v) in used:
+                            notes[seq[x]].append(f"{v} would fit but is used on {svc_of_slip.get(str(v), 'another service')}")
+                else:
+                    free = max(b - a - 1, 0)
+                    for x in range(p, q):
+                        notes[seq[x]].append(f"{q - p} install(s) but {free} number(s) free between {a} and {b}")
+            p = q
+
+        # MEDIUM (a): day edges extending a run of >= 2 consecutive known slips.
+        days = {}
+        for x, r in enumerate(seq):
+            days.setdefault(d.at[r, "date"], []).append(x)
+        for day, xs in days.items():
+            if (who, day) in rev_days:
+                for x in xs:
+                    if not known[seq[x]] and "day's slips run downward" not in " ".join(notes[seq[x]]):
+                        notes[seq[x]].append("day's slips run downward — not filled; check the slip book")
+                continue
+            kx = [x for x in xs if known[seq[x]]]
+            if len(kx) >= 2:
+                # after the last known
+                l1, l2 = kx[-2], kx[-1]
+                if l2 - l1 == 1 and int(final[seq[l2]]) - int(final[seq[l1]]) == 1:
+                    tail = [x for x in xs if x > l2 and not known[seq[x]]]
+                    if tail and tail == list(range(l2 + 1, l2 + 1 + len(tail))):
+                        base = int(final[seq[l2]])
+                        vals = [base + (x - l2) for x in tail]
+                        nxt = [int(final[seq[y]]) for y in range(tail[-1] + 1, m) if known[seq[y]]][:1]
+                        ok, bad = _gen_ok(vals)
+                        if ok and (not nxt or vals[-1] < nxt[0]):
+                            for x, v in zip(tail, vals):
+                                _set(seq[x], v, "MEDIUM", f"continues {base} after the day's last slip")
+                f1, f2 = kx[0], kx[1]
+                if f2 - f1 == 1 and int(final[seq[f2]]) - int(final[seq[f1]]) == 1:
+                    head = [x for x in xs if x < f1 and not known[seq[x]]]
+                    if head and head == list(range(f1 - len(head), f1)):
+                        base = int(final[seq[f1]])
+                        vals = [base - (f1 - x) for x in head]
+                        prv = [int(final[seq[y]]) for y in range(head[0] - 1, -1, -1) if known[seq[y]]][:1]
+                        ok, bad = _gen_ok(vals)
+                        if ok and (not prv or vals[0] > prv[0]):
+                            for x, v in zip(head, vals):
+                                _set(seq[x], v, "MEDIUM", f"counts back from {base}, the day's first slip")
+
+        # MEDIUM (b): a day with no known slip — continue from the previous
+        # day or count back from the next, if exactly one way is clean.
+        for day, xs in days.items():
+            if any(known[seq[x]] for x in xs) or (who, day) in rev_days:
+                continue
+            prv = [(y, int(final[seq[y]])) for y in range(xs[0] - 1, -1, -1) if known[seq[y]]][:1]
+            nxt = [(y, int(final[seq[y]])) for y in range(xs[-1] + 1, m) if known[seq[y]]][:1]
+            opts = []
+            if prv:
+                y, s = prv[0]
+                vals = [s + (x - y) for x in xs]
+                ok, bad = _gen_ok(vals)
+                if ok and (not nxt or vals[-1] < nxt[0][1]):
+                    opts.append(("prev", vals, s))
+            if nxt:
+                y, s = nxt[0]
+                vals = [s - (y - x) for x in xs]
+                ok, bad = _gen_ok(vals)
+                if ok and (not prv or vals[0] > prv[0][1]):
+                    opts.append(("next", vals, s))
+            if len(opts) == 2 and opts[0][1] == opts[1][1]:
+                opts = opts[:1]
+            if len(opts) == 1:
+                how, vals, s = opts[0]
+                why = (f"no slip that day — continues from {s} (previous day)" if how == "prev"
+                       else f"no slip that day — counts back from {s} (next day)")
+                for x, v in zip(xs, vals):
+                    _set(seq[x], v, "MEDIUM", why)
+            else:
+                why = ("no slip that day — both previous-day and next-day series fit; left blank" if len(opts) == 2
+                       else "no slip that day and no clean series to continue")
+                for x in xs:
+                    if not any("install(s) but" in t for t in notes[seq[x]]):
+                        notes[seq[x]].append(why)
+
+    # Twins copy their installation's slip.
+    for k, rows_ in twins.items():
+        r0 = rows_[0]
+        for r in rows_[1:]:
+            if final[r0] and not final[r]:
+                final[r], source[r], conf[r] = final[r0], source[r0], conf[r0]
+                notes[r].append(f"same new meter as {d.at[r0, 'consumer_no']}")
+
+    # PO checks
+    today = date.today()
+    po_dates = []
+    for i in range(n):
+        pd_, fl = po_date_parse(d.at[i, "po_date"], today)
+        po_dates.append(pd_)
+        for t in (fl, po_no_flag(d.at[i, "po_no"])):
+            if t:
+                notes[i].append(t)
+                rep_flag.append(i)
+
+    d["slip_final"] = final
+    d["slip_source"] = source
+    d["confidence"] = conf
+    d["note"] = ["; ".join(dict.fromkeys(t)) for t in notes]
+    d["_po_date"] = po_dates
+    d["_flag"] = [i in set(rep_flag) for i in range(n)]
+    d = d.drop(columns=["_ord"])
+    reports = {
+        "dup": pd.DataFrame(rep_dup),
+        "rev": pd.DataFrame(rep_rev),
+        "disagree": pd.DataFrame([{"SC No": d.at[i, "consumer_no"], "Installer": d.at[i, "installer_id"],
+                                   "Date": d.at[i, "date"], "Time": d.at[i, "time"], "Slip book": f,
+                                   "MI Remarks": a, "Used": c} for i, f, a, c in disagree]),
+        "dup_removed": dup_removed,
+    }
+    return d, reports
+
+
+def me_pick_service(consumer_no: str, sc_no: str, pending: set) -> tuple:
+    """(SC No for the portal, Alt Service No). The portal's USCNO is the MI
+    Consumer No; with a pending list, whichever of the two is on it wins."""
+    if pending:
+        if consumer_no in pending:
+            return consumer_no, sc_no
+        if sc_no and sc_no in pending:
+            return sc_no, consumer_no
+    return consumer_no or sc_no, sc_no if consumer_no else ""
+
+
+def me_slip_status(row) -> str:
+    if row["submitted"] == "Y":
+        return "Submitted"
+    if not row["slip_final"]:
+        return "Blank"
+    if row["confidence"] in ("HIGH", "MEDIUM"):
+        return f"Generated {row['confidence']}"
+    return {"manual": "Manual", "file": "Slip book", "app": "MI Remarks", "both": "Slip book = MI"}.get(
+        row["slip_source"], "Existing")
+
+
+def build_meter_entry_xlsx(rows: pd.DataFrame, reports: dict, pending: set, pending_missing: pd.DataFrame) -> bytes:
+    """The Excel MeterUploader imports: "Upload" (exact headers, in order) plus
+    Summary, Fix before upload, Duplicate slips, Slip check, Not in data."""
+    from openpyxl import Workbook
+    from openpyxl.styles import Font, PatternFill, Alignment
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Upload"
+    ws.append(ME_UPLOAD_HEADERS)
+    hdr_fill = PatternFill("solid", fgColor="14181D")
+    for c in ws[1]:
+        c.font = Font(bold=True, color="FFFFFF")
+        c.fill = hdr_fill
+        c.alignment = Alignment(horizontal="center")
+    fills = {"HIGH": PatternFill("solid", fgColor="C6EFCE"), "MEDIUM": PatternFill("solid", fgColor="FFEB9C"),
+             "blank": PatternFill("solid", fgColor="D9D9D9"), "problem": PatternFill("solid", fgColor="FFC7CE")}
+
+    def _num(s):
+        s = me_svc(s)
+        return int(s) if s.isdigit() else (s or None)
+
+    def _kwh(s):
+        try:
+            return float(s) if s not in ("", None) else None
+        except ValueError:
+            return s
+
+    ncol = len(ME_UPLOAD_HEADERS)
+    for row_i, r in enumerate(rows.to_dict("records"), start=2):
+        svc, alt = me_pick_service(r["consumer_no"], r["sc_no"], pending)
+        try:
+            inst_d = datetime.strptime(r["date"], "%Y-%m-%d")
+        except (TypeError, ValueError):
+            inst_d = None
+        ws.append([_num(svc), r["new_meter_no"], r["old_meter_no"], _kwh(r["final_kwh"]),
+                   int(r["slip_final"]) if r["slip_final"] else None, r["po_no"], r["_po_date"],
+                   inst_d, r["time"], r["installer_id"], r["section"], _num(alt), me_slip_status(r),
+                   r["confidence"], r["note"]])
+        for col in (1, 5, 12):
+            ws.cell(row=row_i, column=col).number_format = "0"
+        ws.cell(row=row_i, column=7).number_format = "DD-MM-YYYY"
+        ws.cell(row=row_i, column=8).number_format = "DD-MM-YYYY"
+        kind = ("problem" if r["_flag"] else "blank" if not r["slip_final"]
+                else r["confidence"] if r["confidence"] in ("HIGH", "MEDIUM") else None)
+        if kind:
+            for col in range(1, ncol + 1):
+                ws.cell(row=row_i, column=col).fill = fills[kind]
+    widths = [14, 18, 18, 12, 10, 14, 12, 12, 10, 16, 18, 14, 16, 11, 60]
+    for i, w in enumerate(widths, start=1):
+        ws.column_dimensions[ws.cell(row=1, column=i).column_letter].width = w
+    ws.freeze_panes = "A2"
+
+    def _sheet(title, df, cols=None):
+        s = wb.create_sheet(title)
+        if df is None or df.empty:
+            s.append(["Nothing to show"])
+            return
+        cols = cols or list(df.columns)
+        s.append(cols)
+        for i in range(1, len(cols) + 1):
+            s.cell(row=1, column=i).font = Font(bold=True)
+        for rec in df[cols].itertuples(index=False):
+            s.append([(_num(v) if isinstance(v, str) and v.isdigit() and len(v) > 9 else v) for v in rec])
+        for i in range(1, len(cols) + 1):
+            s.column_dimensions[s.cell(row=1, column=i).column_letter].width = 18
+        s.freeze_panes = "A2"
+
+    st_ = me_summary(rows, reports)
+    _sheet("Summary", pd.DataFrame({"Item": list(st_), "Count": list(st_.values())}))
+    fix = rows[(rows["slip_final"] == "") | rows["_flag"]]
+    _sheet("Fix before upload", fix.assign(Reason=fix["note"].where(fix["note"] != "", "no slip")),
+           ["consumer_no", "sc_no", "date", "time", "installer_id", "section", "slip_final", "Reason"])
+    _sheet("Duplicate slips", reports.get("dup"))
+    chk = pd.concat([reports.get("disagree", pd.DataFrame()).assign(Kind="file vs app")
+                     if not reports.get("disagree", pd.DataFrame()).empty else pd.DataFrame(),
+                     reports.get("rev", pd.DataFrame()).assign(Kind="reversed day")
+                     if not reports.get("rev", pd.DataFrame()).empty else pd.DataFrame()], ignore_index=True)
+    _sheet("Slip check - file vs app", chk.fillna(""))
+    _sheet("Not in data", pending_missing)
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def me_summary(rows: pd.DataFrame, reports: dict) -> dict:
+    c = rows["confidence"]
+    return {"Rows": len(rows), "Existing slips": int((c == "existing").sum()), "Generated HIGH": int((c == "HIGH").sum()),
+            "Generated MEDIUM": int((c == "MEDIUM").sum()), "Blank": int((rows["slip_final"] == "").sum()),
+            "Duplicates removed (all data)": int(reports.get("dup_removed", 0)),
+            "Flagged rows": int(rows["_flag"].sum()), "Already submitted": int((rows["submitted"] == "Y").sum())}
+
+
+# ── Readers for the four uploads ──────────────────────────────────────────────
+def _me_header_scan(ws, wants: list, rows: int = 15):
+    """(header row, {want: col}) where every `wants` entry (a tuple of words)
+    matches some header cell by substring, or (None, None)."""
+    for r in range(1, min(rows, ws.max_row) + 1):
+        cells = {c: str(ws.cell(row=r, column=c).value or "").strip().lower() for c in range(1, ws.max_column + 1)}
+        found = {}
+        for want in wants:
+            for c, v in cells.items():
+                if v and any(w in v for w in want):
+                    found[want] = c
+                    break
+        if len(found) == len(wants):
+            return r, found
+    return None, None
+
+
+def read_slip_file(uploaded_file) -> dict:
+    """Our slip-book file: {service no: slip text}. Any sheet with a service
+    number column and a REMARKS / slip column."""
+    ws = read_mdms_sheet(uploaded_file)
+    svc_w, slip_w = ("uscno", "service", "sc no", "scno", "consumer"), ("remark", "slip")
+    hr, cols = _me_header_scan(ws, [svc_w, slip_w])
+    if hr is None:
+        return {}
+    out = {}
+    for r in range(hr + 1, ws.max_row + 1):
+        k = me_svc(ws.cell(row=r, column=cols[svc_w]).value)
+        v = ws.cell(row=r, column=cols[slip_w]).value
+        if k and v is not None and str(v).strip():
+            out[k] = me_svc(v)
+    return out
+
+
+def read_pending_file(uploaded_file):
+    """Portal pending list: column B = USCNO, column E = new meter no.
+    Returns (set of USCNO, DataFrame USCNO / New Meter No)."""
+    ws = read_mdms_sheet(uploaded_file)
+    rows = []
+    for r in range(1, ws.max_row + 1):
+        u = me_svc(ws.cell(row=r, column=2).value)
+        if u.isdigit() and len(u) >= 6:
+            rows.append({"USCNO": u, "New Meter No": me_svc(ws.cell(row=r, column=5).value)})
+    df = pd.DataFrame(rows, columns=["USCNO", "New Meter No"])
+    return set(df["USCNO"]), df
+
+
+def read_submitted_report(uploaded_file) -> set:
+    """MeterUploader's report: the "SC No" column of its "Submitted" sheet."""
+    wb = openpyxl.load_workbook(uploaded_file, read_only=True, data_only=True)
+    name = next((n for n in wb.sheetnames if n.strip().lower() == "submitted"), None)
+    if not name:
+        return set()
+    ws = wb[name]
+    it = ws.iter_rows(values_only=True)
+    hdr = [str(h or "").strip().lower() for h in next(it, [])]
+    if "sc no" not in hdr:
+        return set()
+    ci = hdr.index("sc no")
+    return {me_svc(r[ci]) for r in it if r and len(r) > ci and me_svc(r[ci])}
+
+
+
+
+# ── Data: install log + the MeterEntryData overlay ────────────────────────────
+ME_OVERLAY_KEEP = ("slip_file", "slip_final", "slip_source", "submitted", "updated_at")
+
+
+def me_rows_from_log(log: pd.DataFrame) -> tuple:
+    """The install log as meter-entry rows, one per Consumer No (the earliest
+    install if a consumer appears twice). Returns (rows, installs with no Consumer No)."""
+    if log is None or log.empty or "sno" not in log.columns:
+        return pd.DataFrame(columns=METER_ENTRY_COLS), 0
+    lg = log.copy()
+    for c in ("date", "time", "installer_id", "location", "sno", "old_meter_no", "new_meter_no",
+              "change_slip", "sc_no", "final_kwh", "po_no", "po_date"):
+        if c not in lg.columns:
+            lg[c] = ""
+    lg = lg[lg["installer_id"].map(is_valid_installer_id)]
+    sno = lg["sno"].map(me_svc)
+    no_sno = int((sno == "").sum())
+    lg = lg.assign(_cn=sno)[sno != ""].sort_values(["date", "time"]).drop_duplicates("_cn")
+    txt = lambda c: lg[c].astype(str).replace({"nan": "", "None": ""}).str.strip()
+    out = pd.DataFrame({
+        "date": txt("date"), "time": txt("time"), "installer_id": txt("installer_id"), "section": txt("location"),
+        "sc_no": lg["sc_no"].map(me_svc), "consumer_no": lg["_cn"], "old_meter_no": txt("old_meter_no"),
+        "new_meter_no": txt("new_meter_no"), "final_kwh": txt("final_kwh"), "po_no": txt("po_no"),
+        "po_date": txt("po_date"), "slip_app": lg["change_slip"].map(me_svc),
+    })
+    for c in METER_ENTRY_COLS:
+        if c not in out.columns:
+            out[c] = ""
+    out["submitted"] = "N"
+    return out[METER_ENTRY_COLS].reset_index(drop=True), no_sno
+
+
+def me_load_overlay(fresh: bool = False) -> pd.DataFrame:
+    """MeterEntryData, all sections (raw — the duplicate and series checks need
+    everyone's slips, also in the supervisor app)."""
+    raw = get_data_unscoped(METER_ENTRY_SHEET) if fresh else _get_data_raw(METER_ENTRY_SHEET)
+    if raw is None or raw.empty:
+        return pd.DataFrame(columns=METER_ENTRY_COLS)
+    raw = raw.copy()
+    for c in METER_ENTRY_COLS:
+        if c not in raw.columns:
+            raw[c] = ""
+    raw = raw[METER_ENTRY_COLS].astype(str).replace({"nan": "", "None": ""})
+    for c in ("consumer_no", "sc_no", "slip_app", "slip_file", "slip_final"):
+        raw[c] = raw[c].map(me_svc)
+    raw["submitted"] = raw["submitted"].where(raw["submitted"].isin(["Y", "N"]), "N")
+    return raw[raw["consumer_no"] != ""].drop_duplicates("consumer_no", keep="last").reset_index(drop=True)
+
+
+def me_combine(rows: pd.DataFrame, overlay: pd.DataFrame) -> pd.DataFrame:
+    """Install-log rows with the overlay's slip-book number, manual / submitted
+    slip and submitted flag laid on top (matched by Consumer No)."""
+    if overlay is None or overlay.empty:
+        return rows
+    ov = overlay.set_index("consumer_no")
+    out = rows.copy()
+    m = out["consumer_no"].isin(ov.index)
+    if m.any():
+        o = ov.loc[out.loc[m, "consumer_no"]]
+        out.loc[m, "slip_file"] = o["slip_file"].values
+        out.loc[m, "submitted"] = o["submitted"].values
+        keep = (o["submitted"].values == "Y") | (o["slip_source"].values == "manual")
+        idx = out.index[m][keep]
+        out.loc[idx, "slip_final"] = o["slip_final"].values[keep]
+        out.loc[idx, "slip_source"] = o["slip_source"].values[keep]
+    return out
+
+
+def me_upsert_overlay(changes: list, now_txt: str) -> bool:
+    """Write overlay rows (dicts with consumer_no + any METER_ENTRY_COLS) into
+    MeterEntryData, replacing earlier rows for the same Consumer No."""
+    ov = me_load_overlay(fresh=True)
+    rows = {r["consumer_no"]: r for r in ov.to_dict("records")}
+    for ch in changes:
+        cur = rows.get(ch["consumer_no"], {c: "" for c in METER_ENTRY_COLS})
+        cur.update({k: ("" if v is None else str(v)) for k, v in ch.items() if k in METER_ENTRY_COLS})
+        cur["updated_at"] = now_txt
+        if cur.get("submitted") not in ("Y", "N"):
+            cur["submitted"] = "N"
+        rows[ch["consumer_no"]] = cur
+    out = pd.DataFrame(list(rows.values()), columns=METER_ENTRY_COLS)
+    with store_save():        # supervisors may write this sheet (their own sections)
+        return safe_update(METER_ENTRY_SHEET, out.astype(str))
+
+
+def me_now() -> str:
+    return datetime.now(IST).strftime("%Y-%m-%d %H:%M")
+
+
+def _me_in_scope(sec) -> bool:
+    return in_sup_scope(sec) if SUPERVISOR_MODE else True
+
+
+# ── The Dashboard section ─────────────────────────────────────────────────────
+@st.fragment
+def render_meter_entry_section():
+    """Dashboard (and supervisor app): pick dates and sections, download the
+    Excel MeterUploader imports. A fragment: its controls rerun only itself."""
+    exp = st.expander("📤 Meter Entry Export — Excel for MeterUploader", key="me_exp", on_change="rerun")
+    if not getattr(exp, "open", True):
+        return
+    with exp:
+        _me_body()
+
+
+def _me_body():
+    now_txt = me_now()
+    st.markdown("""<style>
+        [class*="st-key-me_"] [data-testid="stFileUploaderDropzone"] { padding: 2px 6px; min-height: 0; height: 42px; }
+        [class*="st-key-me_"] [data-testid="stFileUploaderDropzoneInstructions"] { display: none; }
+    </style>""", unsafe_allow_html=True)
+
+    log = _get_data_raw("UploadedInstallLog")           # all sections: duplicates are checked everywhere
+    rows, no_sno = me_rows_from_log(log)
+    if rows.empty:
+        st.info("No installs with a Consumer No in the install log yet.")
+        return
+    overlay = me_load_overlay()
+    allrows = me_combine(rows, overlay)
+    sig = (len(log), _sheet_version("UploadedInstallLog"), _sheet_version(METER_ENTRY_SHEET), len(overlay))
+    cache = st.session_state.get("_me_comp")
+    if not cache or cache[0] != sig:
+        st.session_state["_me_comp"] = (sig, *compute_slips(allrows))
+    _, comp, rep = st.session_state["_me_comp"]
+
+    # 1. Filters ---------------------------------------------------------------
+    mine = comp[comp["section"].map(_me_in_scope)]
+    dts = pd.to_datetime(mine["date"], errors="coerce")
+    dmin = dts.min().date() if dts.notna().any() else date.today()
+    dmax = dts.max().date() if dts.notna().any() else date.today()
+    f1, f2 = st.columns([1.2, 2])
+    with f1:
+        dr = st.date_input("Installation dates", value=(max(dmin, dmax.replace(day=1)), dmax),
+                           min_value=dmin, max_value=dmax, format="DD/MM/YYYY", key="me_dates")
+    secs_all = sorted(s for s in mine["section"].unique() if s)
+    with f2:
+        secs = st.multiselect("Sections", secs_all, default=secs_all, key="me_secs")
+    f3, f4 = st.columns([1.6, 1])
+    with f3:
+        who = st.selectbox("Installer", ["All installers"] + sorted(mine["installer_id"].unique()), key="me_who")
+    with f4:
+        extras = st.popover("Optional files", width="stretch")
+    with extras:
+        st.caption("Slip-book numbers, the portal's pending list, or MeterUploader's report to mark rows submitted.")
+        f_slip = st.file_uploader("Slip book file", type=["xlsx", "csv"], key="me_slip")
+        f_pend = st.file_uploader("Portal pending list", type=["xlsx"], key="me_pend")
+        f_sub = st.file_uploader("MeterUploader report ('Submitted' sheet)", type=["xlsx"], key="me_sub")
+    t1, t2 = st.columns(2)
+
+    def _fp(f):
+        return f"{getattr(f, 'name', '')}|{getattr(f, 'size', '')}"
+
+    pend_set, pend_df = set(), pd.DataFrame(columns=["USCNO", "New Meter No"])
+    if f_pend is not None:
+        if st.session_state.get("_me_pend_fp") != _fp(f_pend):
+            st.session_state["_me_pend_fp"] = _fp(f_pend)
+            st.session_state["_me_pend"] = read_pending_file(f_pend)
+        pend_set, pend_df = st.session_state.get("_me_pend", (set(), pend_df))
+    with t1:
+        pend_only = st.toggle("Pending on portal only", value=False, disabled=not pend_set, key="me_pend_only")
+    with t2:
+        inc_blank = st.toggle("Include rows without slip", value=True, key="me_inc_blank")
+
+    # Optional uploads (saved to MeterEntryData) ---------------------------------
+    if f_slip is not None and st.session_state.get("_me_slip_fp") != _fp(f_slip):
+        st.session_state["_me_slip_fp"] = _fp(f_slip)
+        smap = read_slip_file(f_slip)
+        if not smap:
+            st.error("❌ No service number + REMARKS / slip columns found in the slip file.")
+        else:
+            m = mine[mine["consumer_no"].isin(smap) | mine["sc_no"].isin(smap)]
+            ch = [{"consumer_no": r["consumer_no"], "slip_file": me_svc(smap.get(r["consumer_no"]) or smap.get(r["sc_no"])),
+                   "section": r["section"], "date": r["date"], "installer_id": r["installer_id"]}
+                  for r in m.to_dict("records") if r["submitted"] != "Y"]
+            if ch and me_upsert_overlay(ch, now_txt):
+                st.success(f"✅ Slip book: {len(ch):,} row(s) got a slip-book number.")
+                st.rerun()
+            elif not ch:
+                st.warning("⚠️ None of the slip file's service numbers are in your installs.")
+    if f_sub is not None and st.session_state.get("_me_sub_fp") != _fp(f_sub):
+        st.session_state["_me_sub_fp"] = _fp(f_sub)
+        done = read_submitted_report(f_sub)
+        if not done:
+            st.error("❌ No 'Submitted' sheet with an 'SC No' column in this file.")
+        else:
+            m = mine[(mine["consumer_no"].isin(done) | mine["sc_no"].isin(done)) & (mine["submitted"] != "Y")]
+            # The slip each row went in with is frozen with it.
+            ch = [{**{c: r[c] for c in METER_ENTRY_COLS if c in r}, "submitted": "Y"} for r in m.to_dict("records")]
+            if ch and me_upsert_overlay(ch, now_txt):
+                st.success(f"✅ Marked {len(ch):,} row(s) as submitted.")
+                st.rerun()
+            elif not ch:
+                st.info("Nothing new to mark — those rows are already submitted or not in your sections.")
+
+    d_from, d_to = (dr if isinstance(dr, (list, tuple)) and len(dr) == 2 else (dr, dr))
+    v = mine[(dts >= pd.Timestamp(d_from)) & (dts <= pd.Timestamp(d_to)) & mine["section"].isin(secs)]
+    if who != "All installers":
+        v = v[v["installer_id"] == who]
+    if pend_only and pend_set:
+        v = v[v["consumer_no"].isin(pend_set) | v["sc_no"].isin(pend_set)]
+    if not inc_blank:
+        v = v[v["slip_final"] != ""]
+    v = v.sort_values(["section", "installer_id", "date", "time"])
+
+    # 2. Summary + download --------------------------------------------------------
+    sm = me_summary(v, rep)
+    render_stat_tiles([
+        ("list", f"{sm['Rows']:,}", "Rows", "in filter", "normal"),
+        ("check", f"{sm['Existing slips']:,}", "Existing", "slips", "normal"),
+        ("bolt", f"{sm['Generated HIGH']:,}/{sm['Generated MEDIUM']:,}", "Filled", "high/med", "normal"),
+        ("alert", f"{sm['Blank']:,}", "Blank", f"{sm['Flagged rows']:,} flagged",
+         "danger" if sm["Blank"] or sm["Flagged rows"] else "normal"),
+    ])
+    known_svcs = set(comp["consumer_no"]) | set(comp["sc_no"])
+    pend_missing = pend_df[~pend_df["USCNO"].isin(known_svcs)] if pend_set else pend_df
+    sec_txt = "-".join(_re.sub(r"[^A-Za-z0-9]+", "", s)[:12] for s in secs) if len(secs) <= 3 else f"{len(secs)}sections"
+    fname = f"MeterEntries_{sec_txt or 'none'}_{pd.Timestamp(d_from):%Y%m%d}_{pd.Timestamp(d_to):%Y%m%d}.xlsx"
+    if not v.empty:
+        lazy_download_button(f"📥 Download Excel for MeterUploader ({len(v):,} rows)",
+                             lambda: build_meter_entry_xlsx(v, rep, pend_set, pend_missing), fname,
+                             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "me_dl")
+    _bits = [f"Duplicate slips blanked across all sections: {sm['Duplicates removed (all data)']:,}"]
+    if not rep["rev"].empty:
+        _bits.append(f"reversed days: {len(rep['rev']):,}")
+    if no_sno:
+        _bits.append(f"{no_sno:,} install(s) have no Consumer No and can't be exported")
+    _miss = int((v["final_kwh"] == "").sum())
+    if _miss:
+        _bits.append(f"{_miss:,} row(s) have no final kWh / PO yet — upload their MI file once in Admin → "
+                     "Master MDMS upload (older installs were saved before these were captured)")
+    if pend_set and not pend_missing.empty:
+        _bits.append(f"{len(pend_missing):,} pending service(s) not in the data (see 'Not in data' sheet)")
+    st.caption(" · ".join(_bits))
+
+    # 3. Rows, with slip corrections -----------------------------------------------
+    with st.popover(f"Check / correct slips ({len(v):,} rows)", width="stretch"):
+        show = pd.DataFrame({
+            "SC No": v["consumer_no"], "Date": v["date"], "Time": v["time"], "Installer": v["installer_id"],
+            "Section": v["section"], "Slip": v["slip_final"], "Status": v.apply(me_slip_status, axis=1),
+            "Notes": v["note"],
+        })
+        ed = st.data_editor(show, hide_index=True, width="stretch", key=f"me_ed_{sig[0]}_{sig[2]}",
+                            height=dataframe_height(len(show), max_px=440),
+                            disabled=["SC No", "Date", "Time", "Installer", "Section", "Status", "Notes"],
+                            column_config={"Slip": st.column_config.TextColumn(
+                                "Slip", help="6 digits; saved as a manual correction")})
+        changed = ed[ed["Slip"].astype(str) != show["Slip"].astype(str)]
+        if not changed.empty:
+            pin_ok = True
+            if not SUPERVISOR_MODE:
+                pin_ok = st.text_input("PIN to save slip corrections", type="password", key="me_pin") == PIN_CODE
+            if st.button(f"💾 Save {len(changed)} slip correction(s)", type="primary", width="stretch",
+                         disabled=not pin_ok, key="me_save_corr"):
+                used = {s: c for s, c in zip(comp["slip_final"], comp["consumer_no"]) if s}
+                by_cn = mine.set_index("consumer_no")
+                errs, ch = [], []
+                for _, r in changed.iterrows():
+                    s = me_svc(r["Slip"])
+                    if s and not slip_check(s)[0]:
+                        errs.append(f"{r['SC No']}: '{s}' is not 6 digits")
+                    elif s and used.get(s) not in (None, r["SC No"]):
+                        errs.append(f"{r['SC No']}: {s} is already on {used[s]}")
+                    elif r["SC No"] not in by_cn.index or by_cn.at[r["SC No"], "submitted"] == "Y":
+                        errs.append(f"{r['SC No']}: submitted or not in your sections — not changed")
+                    else:
+                        b = by_cn.loc[r["SC No"]]
+                        ch.append({"consumer_no": r["SC No"], "slip_final": s, "slip_source": "manual" if s else "",
+                                   "section": b["section"], "date": b["date"], "installer_id": b["installer_id"]})
+                for e in errs:
+                    st.error(f"❌ {e}")
+                if ch and me_upsert_overlay(ch, now_txt):
+                    st.success(f"✅ Saved {len(ch)} correction(s).")
+                    st.rerun()
+
+
 # ═══════════════════════════════════════════════════════════════════════════════
 #  DASHBOARD
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -10022,6 +10919,10 @@ with tab_dash:
                                 file_name=st.session_state["weekly_report_name"], mime="application/pdf",
                                 width="stretch", key="download_weekly_report", on_click="ignore")
 
+        # ── Meter Entry Export (Excel for MeterUploader) — admin and supervisors
+        st.divider()
+        render_meter_entry_section()
+
 # ═══════════════════════════════════════════════════════════════════════════════
 #  ANALYTICS  (fully independent of Installations/Inventory/Technicians —
 #  purely for live installer-performance tracking on the phone while traveling)
@@ -10096,7 +10997,8 @@ def process_analytics_upload(analytics_file) -> dict:
         st.warning("⚠️ No valid TL_ installer rows with a date and time were found in this file.")
         return {"ok": True, "wrote": False}
 
-    araw_detail_cols = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter"]
+    araw_detail_cols = ["location", "meter_type", "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter",
+                        "sc_no", "final_kwh", "po_no", "po_date"]
     df_araw_existing = get_data_fresh("AnalyticsRaw")
     if df_araw_existing.empty:
         df_araw_existing = pd.DataFrame(columns=["key", "date", "time", "installer_id", "hour"] + araw_detail_cols)
@@ -10497,7 +11399,8 @@ with tab_analytics:
                     if len(_missing) and st.button(f"Sync {len(_missing):,} install(s) from the install log into Analytics",
                                                    width="stretch", key=f"analytics_sync_{sel_date}"):
                         _cols = ["key", "date", "time", "installer_id", "hour", "location", "meter_type",
-                                 "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter"]
+                                 "sno", "old_meter_no", "new_meter_no", "lat", "long", "change_slip", "check_meter",
+                                 "sc_no", "final_kwh", "po_no", "po_date"]
                         _rows = []
                         for _, r in _missing.iterrows():
                             _t = str(r.get("time", ""))
@@ -12702,6 +13605,8 @@ def render_store_log(label: str):
     if ok:
         st.success(f"✅ {label} log saved.")
         st.rerun()
+
+
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
